@@ -137,7 +137,7 @@ function start() {
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
     return t;
   });
-  const p = new Image(); p.src = 'scene/paper.webp';
+  const p = new Image(); p.src = (document.documentElement.dataset.base || '') + 'scene/paper.webp';
   const ready = load(p).then(t => { paper = t; });
   // Each poster switches from plain picture to moving paper once it has loaded
   items.forEach((li, i) => Promise.all([ready, ...all('img', li).map(load)]).then(([, a, b]) => { tex[i] = [a, b]; li.classList.add('gl'); paint(clock); }).catch(plain));
@@ -246,7 +246,7 @@ function openProject(el) {                       // a project unfolds when its c
 function route(first) {
   const id = location.hash.slice(1), el = id && $(id), story = el && el.closest('.story');
   const active = document.activeElement;
-  if (id === 'everything' || (first && !id && new URLSearchParams(location.search).get('view') === 'full')) { show('full'); scrollTo(0, 0); return; }
+  if (id === 'everything' || (first && !id && (document.documentElement.dataset.view || new URLSearchParams(location.search).get('view')) === 'full')) { show('full'); scrollTo(0, 0); return; }
   if (view === 'full' && el && id !== 'home') { el.scrollIntoView(); return; }
   if (story) {
     const n = stories.indexOf(story), again = view === 'tale' && at === n;
