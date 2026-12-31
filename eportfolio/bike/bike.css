@@ -1,0 +1,10 @@
+/* The 3D motorbike in About me */
+.js.tale .ride{min-width:440px}.ride figure{text-align:center}
+#bike{position:relative;margin:0 auto;width:255px;height:158px;-webkit-tap-highlight-color:transparent}
+@media(min-width:900px){#bike{width:300px;height:177px}}
+#bike img,#bike canvas{position:absolute;top:0;left:-24px;width:calc(100% + 48px);max-width:none;height:100%;pointer-events:none}
+#bike img{object-fit:contain}#bike.live img{visibility:hidden}
+.ride figcaption{margin-top:18px;text-wrap:balance;line-height:1.4}.ride figcaption b{display:block;font-size:22px;line-height:1.25;font-weight:800;letter-spacing:-.01em;margin-bottom:4px}
+/* only invite people to try it when it can move */
+.ride figcaption span{visibility:hidden}.ride #bike.live+figcaption span{visibility:visible}.calm .ride figcaption span{visibility:hidden!important}
+@media(max-width:899px){.js.tale .ride{min-width:0}}
