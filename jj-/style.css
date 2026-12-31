@@ -2,14 +2,13 @@
 /* COLOURS, one row per stop: c = main colour, on = text on it, a = accent on pale, t = pale tint */
 .s0{--c:#8a1f4b;--on:#fff3dc;--a:#8a1f4b;--t:#fbf3e2}
 .s1{--c:#7a2fb0;--on:#fff6e2;--a:#7a2fb0;--t:#efdff8}
-.s2{--c:#2f55e8;--on:#fff;--a:#2747cc;--t:#dbe3ff}
-.s3{--c:#ff74a6;--on:#2a0f45;--a:#5b1e8c;--t:#ffdfea}
-.s4{--c:#10204f;--on:#f2fbff;--a:#10508a;--t:#d2eff4}
-.s5{--c:#a9e3d3;--on:#14332c;--a:#0b6b52;--t:#d9f3eb}
-.s6{--c:#0c5b45;--on:#fff3dc;--a:#0c5b45;--t:#dcefd0}
-.s7{--c:#5a2bd6;--on:#fff;--a:#5a2bd6;--t:#e6ddff}
-.s8{--c:#1b1036;--on:#fff8ea;--a:#4a2b9c;--t:#e4dcfa}
-.s9{--c:#ffc52b;--on:#211e2b;--a:#8f3a0a;--t:#fff0c9}
+.s2{--c:#ff74a6;--on:#2a0f45;--a:#5b1e8c;--t:#ffdfea}
+.s3{--c:#10204f;--on:#f2fbff;--a:#10508a;--t:#d2eff4}
+.s4{--c:#a9e3d3;--on:#14332c;--a:#0b6b52;--t:#d9f3eb}
+.s5{--c:#0c5b45;--on:#fff3dc;--a:#0c5b45;--t:#dcefd0}
+.s6{--c:#5a2bd6;--on:#fff;--a:#5a2bd6;--t:#e6ddff}
+.s7{--c:#1b1036;--on:#fff8ea;--a:#4a2b9c;--t:#e4dcfa}
+.s8{--c:#ffc52b;--on:#211e2b;--a:#8f3a0a;--t:#fff0c9}
 *{box-sizing:border-box;margin:0}
 html{background:var(--paper);color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;-webkit-text-size-adjust:100%}
 img,svg{display:block;max-width:100%;height:auto}
